@@ -1,5 +1,5 @@
-# 💫 About Me:
-🔭 I’m currently working on FunnelDesign.<br> I’m currently learning funnel design.<br>
+# About Me:
+I’m currently working on FunnelDesign.<br> I’m currently learning funnel design.<br>
 
 
 # 💻 Tech Stack:
